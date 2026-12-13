@@ -1,0 +1,81 @@
+{
+  "candidates": {
+    "task_12": {
+      "V0": [
+        "The assumption is valid.",
+        "The assumption is invalid."
+      ],
+      "V1": [
+        "Valid.",
+        "Invalid."
+      ],
+      "V2": [
+        "This assumption is valid.",
+        "This assumption is invalid."
+      ]
+    },
+    "task_13": {
+      "V0": [
+        "Yes, the statement is true.",
+        "No, the statement is false."
+      ],
+      "V1": [
+        "Yes.",
+        "No."
+      ],
+      "V2": [
+        "The answer is yes.",
+        "The answer is no."
+      ]
+    }
+  },
+  "models": {
+    "qwen_math_7b": {
+      "name": "Qwen/Qwen2.5-Math-7B",
+      "family": "Qwen",
+      "type": "baseline"
+    },
+    "distill_qwen_7b": {
+      "name": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "family": "Qwen",
+      "type": "distill"
+    },
+    "llama_8b": {
+      "name": "meta-llama/Meta-Llama-3.1-8B",
+      "family": "Llama",
+      "type": "baseline"
+    },
+    "distill_llama_8b": {
+      "name": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "family": "Llama",
+      "type": "distill"
+    }
+  },
+  "revisions": {
+    "qwen_math_7b": "b101308fe89651ea5ce025f25317fea6fc07e96e",
+    "distill_qwen_7b": "916b56a44061fd5cd7d6a8fb632557ed4f724f60",
+    "llama_8b": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "distill_llama_8b": "6a6f4aa4197940add57724a7707d069478df56b1"
+  },
+  "tasks": {
+    "task_12": 2563,
+    "task_13": 1000
+  },
+  "variants": [
+    "V1",
+    "V2"
+  ],
+  "smoke_samples": 8,
+  "full_configurations": 16,
+  "full_sample_evaluations": 28504,
+  "full_candidate_scores": 57008,
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 42,
+    "paired_by": "sample ID",
+    "shared_indices_across_variants": true
+  },
+  "historical_revision_limitation": "Historical original-run revisions were not recorded; V0 predictions and scores were reproduced exactly using the recorded cached commits.",
+  "v0_report": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\complete_v0_verification_summary.json",
+  "v0_report_sha256": "fec49686739f4b8ec4f2f14df7b4810d763ee7d8bd1f234b2cee16844576f6d4"
+}

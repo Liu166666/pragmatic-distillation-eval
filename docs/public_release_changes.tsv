@@ -1,0 +1,52 @@
+change	path
+withheld PUB text	data/raw/task_14.jsonl
+withheld PUB text	data/raw/task_4.jsonl
+withheld PUB text	data/raw/task_13.jsonl
+withheld PUB text	data/raw/task_12.jsonl
+withheld PUB text	data/processed/task_12_converted.jsonl
+withheld PUB text	data/processed/task_13_converted.jsonl
+withheld PUB text	data/processed/task_4_converted.jsonl
+withheld PUB text	data/processed/task_14_converted.jsonl
+numeric projection	results/raw_predictions/distill_llama_8b_task_4.jsonl
+numeric projection	results/raw_predictions/distill_qwen_7b_task_4.jsonl
+numeric projection	results/raw_predictions/llama_8b_task_4.jsonl
+numeric projection	results/raw_predictions/qwen_math_7b_task_4.jsonl
+numeric projection	results/raw_predictions/llama_8b_task_14.jsonl
+numeric projection	results/raw_predictions/distill_qwen_7b_task_14.jsonl
+numeric projection	results/raw_predictions/qwen_math_7b_task_14.jsonl
+numeric projection	results/raw_predictions/distill_llama_8b_task_14.jsonl
+numeric projection	results/error_analysis/core_improvement_cases.jsonl
+numeric projection	results/error_analysis/core_regression_cases.jsonl
+annotation projection; original labels unchanged	results/error_analysis/manual_error_annotation_120_T4.csv
+removed tokenizer kwargs including personal paths	results/pub_verbalization/v0_full_20261109/qwen_math_7b_task_12_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/v0_full_20261109/distill_qwen_7b_task_12_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/v0_full_20261109/qwen_math_7b_task_13_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/v0_full_20261109/distill_qwen_7b_task_13_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/qwen_math_7b_task_12_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/qwen_math_7b_task_12_V1.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_llama_8b_task_12_V2.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/qwen_math_7b_task_12_V2.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/llama_8b_task_12_V1.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/qwen_math_7b_task_13_V2.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_llama_8b_task_13_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/llama_8b_task_12_V2.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/llama_8b_task_12_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_qwen_7b_task_13_V1.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/llama_8b_task_13_V2.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_qwen_7b_task_12_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_qwen_7b_task_13_V2.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_qwen_7b_task_12_V1.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_llama_8b_task_13_V1.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/llama_8b_task_13_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_qwen_7b_task_12_V2.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_llama_8b_task_12_V1.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/qwen_math_7b_task_13_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_llama_8b_task_13_V2.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/qwen_math_7b_task_13_V1.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_qwen_7b_task_13_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/llama_8b_task_13_V1.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/a1_v1v2_20261109/distill_llama_8b_task_12_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/v0_llama_resume_20261109_1847/distill_llama_8b_task_13_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/v0_llama_resume_20261109_1847/llama_8b_task_12_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/v0_llama_resume_20261109_1847/llama_8b_task_13_V0.metadata.json
+removed tokenizer kwargs including personal paths	results/pub_verbalization/v0_llama_resume_20261109_1847/distill_llama_8b_task_12_V0.metadata.json

@@ -1,0 +1,59 @@
+{
+  "model_key": "distill_qwen_7b",
+  "checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "variant": "V0",
+  "task": "task_12",
+  "started_utc": "2026-11-09T15:38:10.028577+00:00",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "offline": true,
+  "requested_revision": null,
+  "revision_limitation": "Historical config does not pin revisions; verify cached commits before formal execution.",
+  "packages": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.46.3",
+    "bitsandbytes": "0.49.2",
+    "accelerate": "1.13.0",
+    "numpy": "2.4.4",
+    "PyYAML": "6.0.3"
+  },
+  "source_hashes": {
+    "config.yaml": "9973bd9134539085dc270e0ab5fb67314ca3f071bdc23c3c1e2ecc7b5f75cf47",
+    "src/scoring.py": "0a32cb046a2025487e51722665dcc0ff3d113bdea2005d6b4085f7c3c7d52b44",
+    "src/evaluator.py": "60bb68a6f48bc5e45ae9ebd1534f721a2f222c7f73095328a709f82be359c4fb",
+    "src/model_loader.py": "9d75bedec2b7a1740f0e20d39bf2cbeeca1556e28e533a511c182ba7b745332d",
+    "src/pub_verbalization.py": "3f1e973703225a992946002d469ceb903c3ae894af07ab6537485f5145a2a794",
+    "scripts/run_pub_verbalization.py": "c97df8d3d75e034ecbef70d289d2e5c23fee2237a81602472c62a85a5011dfd0"
+  },
+  "data_sha256": "7558ec2d5640cb022a565216fe321532f27eb222ea016f30373009a04bb5b2dc",
+  "candidate_mapping": {
+    "V0": [
+      "The assumption is valid.",
+      "The assumption is invalid."
+    ],
+    "V1": [
+      "Valid.",
+      "Invalid."
+    ],
+    "V2": [
+      "This assumption is valid.",
+      "This assumption is invalid."
+    ]
+  },
+  "n": 2563,
+  "scoring": "mean candidate token conditional log probability; separate tokenization; first-index ties",
+  "quantization": {
+    "bits": 4,
+    "type": "nf4",
+    "double_quant": true,
+    "compute_dtype": "float16"
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 42,
+    "alignment": "sample ID; shared draws across variants/families"
+  },
+  "resolved_model_commit": "916b56a44061fd5cd7d6a8fb632557ed4f724f60",
+  "accuracy": 0.777214202106906,
+  "prediction_sha256": "c9023283b6718c05dea8228d369d2ec9db0d6803e583ca950997bfb92ce2d10d"
+}

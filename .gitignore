@@ -1,0 +1,18 @@
+# Local environment and credentials
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.safetensors
+*.pt
+*.pth
+*.bin
+.cache/
+models/
+recomputed/
+# PUB text is obtained separately; do not commit it without permission
+data/raw/task_*.jsonl
+data/processed/task_*_converted.jsonl

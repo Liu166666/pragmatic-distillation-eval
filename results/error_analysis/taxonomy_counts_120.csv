@@ -1,0 +1,13 @@
+﻿family,main_category,fine_grained_category,count
+Llama,Contextual Interpretation Errors,Entity / Proposition Confusion,6
+Llama,Contextual Interpretation Errors,Polarity Reversal,2
+Llama,Inference Strength Errors,Excessive Uncertainty,47
+Llama,Inference Strength Errors,Over-Inference,1
+Llama,Inference Strength Errors,Weaker Quantification,1
+Llama,Interpretation Precision Errors,Lack of Specificity,2
+Llama,Interpretation Precision Errors,Semantic Overlap,1
+Qwen,Contextual Interpretation Errors,Entity / Proposition Confusion,17
+Qwen,Contextual Interpretation Errors,Polarity Reversal,11
+Qwen,Inference Strength Errors,Excessive Uncertainty,19
+Qwen,Inference Strength Errors,Over-Inference,12
+Qwen,Interpretation Precision Errors,Semantic Overlap,1

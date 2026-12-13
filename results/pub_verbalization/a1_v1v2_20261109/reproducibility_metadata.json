@@ -1,0 +1,36 @@
+{
+  "completed_utc": "2026-11-09T23:49:56.862980+00:00",
+  "config_sha256": "5dc1f61acd6bebdf3f3833d9ab6442ac2d1c7b1eb7418c79f2d4e7b992ae0943",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.46.3",
+    "bitsandbytes": "0.49.2",
+    "accelerate": "1.13.0",
+    "numpy": "2.4.4",
+    "PyYAML": "6.0.3",
+    "tokenizers": "0.20.3",
+    "huggingface-hub": "0.36.2"
+  },
+  "revisions": {
+    "qwen_math_7b": "b101308fe89651ea5ce025f25317fea6fc07e96e",
+    "distill_qwen_7b": "916b56a44061fd5cd7d6a8fb632557ed4f724f60",
+    "llama_8b": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "distill_llama_8b": "6a6f4aa4197940add57724a7707d069478df56b1"
+  },
+  "orchestrator_sha256": "b76888e99597948acb4b0021f3e98f9d04de43207532e306de681d0c9ae2ff83",
+  "finalizer_sha256": "276182372bb6b632f03583a934ca27e0cff0cbfc2241dc8f608812373884594a",
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 42,
+    "paired_by": "sample ID",
+    "shared_indices_across_variants": true
+  },
+  "inference_implementation": "unchanged original PUB scorer/evaluator/loader",
+  "completed_full_configurations": 16,
+  "full_samples": 28504,
+  "full_candidate_scores": 57008,
+  "smoke_excluded_from_analysis": true,
+  "automatic_retries": 0,
+  "cuda_errors": 0
+}

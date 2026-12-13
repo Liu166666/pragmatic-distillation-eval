@@ -1,0 +1,59 @@
+{
+  "model_key": "distill_llama_8b",
+  "checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+  "variant": "V2",
+  "task": "task_13",
+  "started_utc": "2026-11-09T23:33:51.801464+00:00",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "offline": true,
+  "requested_revision": null,
+  "revision_limitation": "Historical config does not pin revisions; verify cached commits before formal execution.",
+  "packages": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.46.3",
+    "bitsandbytes": "0.49.2",
+    "accelerate": "1.13.0",
+    "numpy": "2.4.4",
+    "PyYAML": "6.0.3"
+  },
+  "source_hashes": {
+    "config.yaml": "9973bd9134539085dc270e0ab5fb67314ca3f071bdc23c3c1e2ecc7b5f75cf47",
+    "src/scoring.py": "0a32cb046a2025487e51722665dcc0ff3d113bdea2005d6b4085f7c3c7d52b44",
+    "src/evaluator.py": "60bb68a6f48bc5e45ae9ebd1534f721a2f222c7f73095328a709f82be359c4fb",
+    "src/model_loader.py": "9d75bedec2b7a1740f0e20d39bf2cbeeca1556e28e533a511c182ba7b745332d",
+    "src/pub_verbalization.py": "3f1e973703225a992946002d469ceb903c3ae894af07ab6537485f5145a2a794",
+    "scripts/run_pub_verbalization.py": "c97df8d3d75e034ecbef70d289d2e5c23fee2237a81602472c62a85a5011dfd0"
+  },
+  "data_sha256": "814e55bbc7056b8bd91175be2d40565db8204ef2356c4a1d2db3e4c57f9fb038",
+  "candidate_mapping": {
+    "V0": [
+      "Yes, the statement is true.",
+      "No, the statement is false."
+    ],
+    "V1": [
+      "Yes.",
+      "No."
+    ],
+    "V2": [
+      "The answer is yes.",
+      "The answer is no."
+    ]
+  },
+  "n": 1000,
+  "scoring": "mean candidate token conditional log probability; separate tokenization; first-index ties",
+  "quantization": {
+    "bits": 4,
+    "type": "nf4",
+    "double_quant": true,
+    "compute_dtype": "float16"
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 42,
+    "alignment": "sample ID; shared draws across variants/families"
+  },
+  "resolved_model_commit": "6a6f4aa4197940add57724a7707d069478df56b1",
+  "accuracy": 0.662,
+  "prediction_sha256": "f19fd6117b472ba4c8af9d231d9599dd5994e748b9788c87f3b2fdf3dbf8666d"
+}

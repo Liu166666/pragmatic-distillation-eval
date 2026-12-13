@@ -1,0 +1,282 @@
+[
+  {
+    "file": "qwen_math_7b_task_12_V0.jsonl",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\qwen_math_7b_task_12_V0.jsonl",
+    "sha256": "436654c673724a8763b34e987f0f93d203e7d3698c39f76ab192091232a00b37"
+  },
+  {
+    "file": "qwen_math_7b_task_12_V0.metadata.json",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\qwen_math_7b_task_12_V0.metadata.json",
+    "sha256": "628b62bad84874d4adc5f6dce6b627c120a50aefdfbfb8df116b128a5e23e283"
+  },
+  {
+    "file": "qwen_math_7b_task_12_V0.regression.json",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\qwen_math_7b_task_12_V0.regression.json",
+    "sha256": "49d7d4d7ee5f3c1789318c14bca246d1ec43dc31644fd6bfef978372f59d1c40"
+  },
+  {
+    "file": "qwen_math_7b_task_13_V0.jsonl",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\qwen_math_7b_task_13_V0.jsonl",
+    "sha256": "a33cbeecb7d01050a6555325563b400e2264953ed2612bde2279544b46551305"
+  },
+  {
+    "file": "qwen_math_7b_task_13_V0.metadata.json",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\qwen_math_7b_task_13_V0.metadata.json",
+    "sha256": "aa7dbe01b02ece9f3d6e4f25b6119ff426f7ab9dc9aeb2949f93bbb7369d1d9a"
+  },
+  {
+    "file": "qwen_math_7b_task_13_V0.regression.json",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\qwen_math_7b_task_13_V0.regression.json",
+    "sha256": "f6e6c110d4272096f3cc43f65745a28589e5b1eb214f637215c2205840673ee4"
+  },
+  {
+    "file": "distill_qwen_7b_task_12_V0.jsonl",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\distill_qwen_7b_task_12_V0.jsonl",
+    "sha256": "c9023283b6718c05dea8228d369d2ec9db0d6803e583ca950997bfb92ce2d10d"
+  },
+  {
+    "file": "distill_qwen_7b_task_12_V0.metadata.json",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\distill_qwen_7b_task_12_V0.metadata.json",
+    "sha256": "c5a253d82dfa6afecece5eac8b6176774327a71bd055f2607fdad5f3fcf5b966"
+  },
+  {
+    "file": "distill_qwen_7b_task_12_V0.regression.json",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\distill_qwen_7b_task_12_V0.regression.json",
+    "sha256": "49d7d4d7ee5f3c1789318c14bca246d1ec43dc31644fd6bfef978372f59d1c40"
+  },
+  {
+    "file": "distill_qwen_7b_task_13_V0.jsonl",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\distill_qwen_7b_task_13_V0.jsonl",
+    "sha256": "88774e1adba7581ce25051606b22994e773e2e03e9f7b41fa340452d86e7e51d"
+  },
+  {
+    "file": "distill_qwen_7b_task_13_V0.metadata.json",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\distill_qwen_7b_task_13_V0.metadata.json",
+    "sha256": "c6f9a196770824265ff73f1c899091573760053ea2fc4838bdc39182717e0ef7"
+  },
+  {
+    "file": "distill_qwen_7b_task_13_V0.regression.json",
+    "source": "results\\pub_verbalization\\v0_full_20261109\\distill_qwen_7b_task_13_V0.regression.json",
+    "sha256": "f6e6c110d4272096f3cc43f65745a28589e5b1eb214f637215c2205840673ee4"
+  },
+  {
+    "file": "llama_8b_task_12_V0.jsonl",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\llama_8b_task_12_V0.jsonl",
+    "sha256": "dbc339b5e2fef5ee147f5192b1bc80274e6c1d0123fe19e7a4fa8caebfd16a1f"
+  },
+  {
+    "file": "llama_8b_task_12_V0.metadata.json",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\llama_8b_task_12_V0.metadata.json",
+    "sha256": "480c7000e0c5a1d096f16b89abc7849c10732d83cc93b6404853452508fce601"
+  },
+  {
+    "file": "llama_8b_task_12_V0.regression.json",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\llama_8b_task_12_V0.regression.json",
+    "sha256": "49d7d4d7ee5f3c1789318c14bca246d1ec43dc31644fd6bfef978372f59d1c40"
+  },
+  {
+    "file": "llama_8b_task_13_V0.jsonl",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\llama_8b_task_13_V0.jsonl",
+    "sha256": "ad25fc13740b614895341fac6c398961e26c60d31f06f3665ff906211f900fa9"
+  },
+  {
+    "file": "llama_8b_task_13_V0.metadata.json",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\llama_8b_task_13_V0.metadata.json",
+    "sha256": "6bba2b8a84660b70e8b48b0f55babc98c9aa030f42c7dae884afc58a0380a8dc"
+  },
+  {
+    "file": "llama_8b_task_13_V0.regression.json",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\llama_8b_task_13_V0.regression.json",
+    "sha256": "f6e6c110d4272096f3cc43f65745a28589e5b1eb214f637215c2205840673ee4"
+  },
+  {
+    "file": "distill_llama_8b_task_12_V0.jsonl",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\distill_llama_8b_task_12_V0.jsonl",
+    "sha256": "0c150ef4636218dbfd9a20dc66bc30c74bb1e30bcf2cb02cd927b6916d6b2714"
+  },
+  {
+    "file": "distill_llama_8b_task_12_V0.metadata.json",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\distill_llama_8b_task_12_V0.metadata.json",
+    "sha256": "029228956c99e0e1aedca9772f1849d58f45dab87468911c9d084c78e273e275"
+  },
+  {
+    "file": "distill_llama_8b_task_12_V0.regression.json",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\distill_llama_8b_task_12_V0.regression.json",
+    "sha256": "49d7d4d7ee5f3c1789318c14bca246d1ec43dc31644fd6bfef978372f59d1c40"
+  },
+  {
+    "file": "distill_llama_8b_task_13_V0.jsonl",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\distill_llama_8b_task_13_V0.jsonl",
+    "sha256": "3d94252caf2a80fc21224cbc3088b2c94f08248ef7d37b59a220f37abf3f58f0"
+  },
+  {
+    "file": "distill_llama_8b_task_13_V0.metadata.json",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\distill_llama_8b_task_13_V0.metadata.json",
+    "sha256": "7d7e837097f176d426b528ea04ca60a089f5b98e2181a187b22744dfdbff3b47"
+  },
+  {
+    "file": "distill_llama_8b_task_13_V0.regression.json",
+    "source": "results\\pub_verbalization\\v0_llama_resume_20261109_1847\\distill_llama_8b_task_13_V0.regression.json",
+    "sha256": "f6e6c110d4272096f3cc43f65745a28589e5b1eb214f637215c2205840673ee4"
+  },
+  {
+    "file": "qwen_math_7b_task_12_V1.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_qwen_math_7b_task_12_V1\\qwen_math_7b_task_12_V1.jsonl",
+    "sha256": "3302154adf607657d056c46558ef794ef7d6edcb4ffdc9ce492a81ce0a5169ac"
+  },
+  {
+    "file": "qwen_math_7b_task_12_V1.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_qwen_math_7b_task_12_V1\\qwen_math_7b_task_12_V1.metadata.json",
+    "sha256": "a49f1d59f5ff23c170bd507d7cf67a313c55abfbbaee93957adc15c89dabe06a"
+  },
+  {
+    "file": "qwen_math_7b_task_12_V2.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_qwen_math_7b_task_12_V2\\qwen_math_7b_task_12_V2.jsonl",
+    "sha256": "f27ae7bdaf671f14a9dd519b9fc8f51b7ac98029e30a8430d31a11bf21ad6d74"
+  },
+  {
+    "file": "qwen_math_7b_task_12_V2.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_qwen_math_7b_task_12_V2\\qwen_math_7b_task_12_V2.metadata.json",
+    "sha256": "188fd7349203ab5c75269a6e8459ac9862dac3cffffaa129ecd82bc266e692ee"
+  },
+  {
+    "file": "qwen_math_7b_task_13_V1.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_qwen_math_7b_task_13_V1\\qwen_math_7b_task_13_V1.jsonl",
+    "sha256": "4daa2f207b6bd44b0dd50e5febc1b93c433aeb37b2a964c0ff8fc7d1e0dad205"
+  },
+  {
+    "file": "qwen_math_7b_task_13_V1.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_qwen_math_7b_task_13_V1\\qwen_math_7b_task_13_V1.metadata.json",
+    "sha256": "64bcd65e88dbbf9496211f4d3d041904a0d6db5225306854cbf14aae67554070"
+  },
+  {
+    "file": "qwen_math_7b_task_13_V2.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_qwen_math_7b_task_13_V2\\qwen_math_7b_task_13_V2.jsonl",
+    "sha256": "9577b3b818fa7d1f49d2f2ab1111cee0c8a7377dba2929cbe91428d6ddfe7082"
+  },
+  {
+    "file": "qwen_math_7b_task_13_V2.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_qwen_math_7b_task_13_V2\\qwen_math_7b_task_13_V2.metadata.json",
+    "sha256": "f76f30fa35e9a706fa5b2673fae99cfc7ddb32797af008d818db7b84b9b721b8"
+  },
+  {
+    "file": "distill_qwen_7b_task_12_V1.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_qwen_7b_task_12_V1\\distill_qwen_7b_task_12_V1.jsonl",
+    "sha256": "ccc030a25d0c3864d14bdabf629bdf95bc22bf9a25fe5d3c4efa16a260f9ed63"
+  },
+  {
+    "file": "distill_qwen_7b_task_12_V1.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_qwen_7b_task_12_V1\\distill_qwen_7b_task_12_V1.metadata.json",
+    "sha256": "df0f1a52807a52e07c9c129d5fbd4f26ddae156cf5fb86e54e686fb2e840211d"
+  },
+  {
+    "file": "distill_qwen_7b_task_12_V2.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_qwen_7b_task_12_V2\\distill_qwen_7b_task_12_V2.jsonl",
+    "sha256": "b4693336fcbbae00d53166c67490f4cdeaee8c36a5322afc18542a912873d935"
+  },
+  {
+    "file": "distill_qwen_7b_task_12_V2.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_qwen_7b_task_12_V2\\distill_qwen_7b_task_12_V2.metadata.json",
+    "sha256": "0798fb92ef4bc8a8348c26c67fa6c84c586de6267a85156ffd490ed2577bf5ab"
+  },
+  {
+    "file": "distill_qwen_7b_task_13_V1.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_qwen_7b_task_13_V1\\distill_qwen_7b_task_13_V1.jsonl",
+    "sha256": "1f953b85bebf5d7f0fe8ee8b5f1ea7b15afaeecfbdb36e033d63d85c591e2b7a"
+  },
+  {
+    "file": "distill_qwen_7b_task_13_V1.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_qwen_7b_task_13_V1\\distill_qwen_7b_task_13_V1.metadata.json",
+    "sha256": "defa5ef48f2f0901d0df962e3f9d0e97e27a23dd728b5ae9a7fe8b48a4cc6b62"
+  },
+  {
+    "file": "distill_qwen_7b_task_13_V2.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_qwen_7b_task_13_V2\\distill_qwen_7b_task_13_V2.jsonl",
+    "sha256": "9bedcd72a1cf38c3466c021c4b7866d78632c118dbfaf879b4172da5f3e0e5cc"
+  },
+  {
+    "file": "distill_qwen_7b_task_13_V2.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_qwen_7b_task_13_V2\\distill_qwen_7b_task_13_V2.metadata.json",
+    "sha256": "6fe5aa8945700e08c86693c5d2129734d78dcf71ebe460159ffa8c21ad27be22"
+  },
+  {
+    "file": "llama_8b_task_12_V1.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_llama_8b_task_12_V1\\llama_8b_task_12_V1.jsonl",
+    "sha256": "7eeeb160b381f69ff4495f548ca7cf9f1c4f32309a55b79ecc64a1804d0edb31"
+  },
+  {
+    "file": "llama_8b_task_12_V1.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_llama_8b_task_12_V1\\llama_8b_task_12_V1.metadata.json",
+    "sha256": "03a6b3a8faf30136c06dbdb18a4f35d404059b086c53700466a4f35b6ae916ba"
+  },
+  {
+    "file": "llama_8b_task_12_V2.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_llama_8b_task_12_V2\\llama_8b_task_12_V2.jsonl",
+    "sha256": "08d8feed4cdeb8ff570ae5ba5f0496388a57e9936060e367676a0435fbe91976"
+  },
+  {
+    "file": "llama_8b_task_12_V2.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_llama_8b_task_12_V2\\llama_8b_task_12_V2.metadata.json",
+    "sha256": "1c71159f0ae4364ef6025e0f682678c3b431960de1ec651330cb655eeb40ec57"
+  },
+  {
+    "file": "llama_8b_task_13_V1.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_llama_8b_task_13_V1\\llama_8b_task_13_V1.jsonl",
+    "sha256": "96ba0a4494314af5f76ed84a4dbbf7460a2e2af5701ad6d329fd9948413865bd"
+  },
+  {
+    "file": "llama_8b_task_13_V1.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_llama_8b_task_13_V1\\llama_8b_task_13_V1.metadata.json",
+    "sha256": "7ab8415c290fa9053359425593915e0dde661cc5e874a4c854c63bfc34c48a16"
+  },
+  {
+    "file": "llama_8b_task_13_V2.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_llama_8b_task_13_V2\\llama_8b_task_13_V2.jsonl",
+    "sha256": "e0715cc3e2c509bd2a99409c3e902554478edb768c4c359c4c2e4887ddd1fb64"
+  },
+  {
+    "file": "llama_8b_task_13_V2.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_llama_8b_task_13_V2\\llama_8b_task_13_V2.metadata.json",
+    "sha256": "033e46fb257481805aadb094ec22273c027c355d6aa7a04c516f0a6717fa4d0d"
+  },
+  {
+    "file": "distill_llama_8b_task_12_V1.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_llama_8b_task_12_V1\\distill_llama_8b_task_12_V1.jsonl",
+    "sha256": "27906ba660d5f6a2783a3dc0ebc68cac4486f94f54c624b54033ab4d3cfbaf90"
+  },
+  {
+    "file": "distill_llama_8b_task_12_V1.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_llama_8b_task_12_V1\\distill_llama_8b_task_12_V1.metadata.json",
+    "sha256": "903f89cc8893ce6f5397c999b43f07afb5240bbca914137c37118308bbadc17c"
+  },
+  {
+    "file": "distill_llama_8b_task_12_V2.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_llama_8b_task_12_V2\\distill_llama_8b_task_12_V2.jsonl",
+    "sha256": "b72c60a7e150fca9815cfaee9721301426413023c5f7c95e0386f1aa673d33ce"
+  },
+  {
+    "file": "distill_llama_8b_task_12_V2.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_llama_8b_task_12_V2\\distill_llama_8b_task_12_V2.metadata.json",
+    "sha256": "5e6330d3c18b7b28f031ff4f957101ec1f2956079c68d05c1254f83b85ef4580"
+  },
+  {
+    "file": "distill_llama_8b_task_13_V1.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_llama_8b_task_13_V1\\distill_llama_8b_task_13_V1.jsonl",
+    "sha256": "56459b0a4bd3ecc379086ddfbbcb08a64168e50789dd3284332c0820a4327662"
+  },
+  {
+    "file": "distill_llama_8b_task_13_V1.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_llama_8b_task_13_V1\\distill_llama_8b_task_13_V1.metadata.json",
+    "sha256": "c843349c6b1ab298a40795aebc19b0cdcb311c65492db721238c3c14b2066cd3"
+  },
+  {
+    "file": "distill_llama_8b_task_13_V2.jsonl",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_llama_8b_task_13_V2\\distill_llama_8b_task_13_V2.jsonl",
+    "sha256": "f19fd6117b472ba4c8af9d231d9599dd5994e748b9788c87f3b2fdf3dbf8666d"
+  },
+  {
+    "file": "distill_llama_8b_task_13_V2.metadata.json",
+    "source": "results\\pub_verbalization\\a1_v1v2_20261109_full_distill_llama_8b_task_13_V2\\distill_llama_8b_task_13_V2.metadata.json",
+    "sha256": "fe167b5294aa938c17feb20a3e02b0c47446bfeaece84551e4c6c7347da5ff26"
+  }
+]

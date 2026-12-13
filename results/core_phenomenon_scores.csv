@@ -1,0 +1,17 @@
+model_key,phenomenon,task_keys,num_tasks,accuracy
+qwen_math_7b,Implicature,task_4,1,0.6165
+qwen_math_7b,Presupposition,task_12,1,0.8181818181818182
+qwen_math_7b,Deixis,task_13,1,0.645
+qwen_math_7b,Reference,task_14,1,0.44759825327510916
+distill_qwen_7b,Implicature,task_4,1,0.595
+distill_qwen_7b,Presupposition,task_12,1,0.777214202106906
+distill_qwen_7b,Deixis,task_13,1,0.645
+distill_qwen_7b,Reference,task_14,1,0.4759825327510917
+llama_8b,Implicature,task_4,1,0.6565
+llama_8b,Presupposition,task_12,1,0.8408115489660554
+llama_8b,Deixis,task_13,1,0.642
+llama_8b,Reference,task_14,1,0.5240174672489083
+distill_llama_8b,Implicature,task_4,1,0.595
+distill_llama_8b,Presupposition,task_12,1,0.6886461178306672
+distill_llama_8b,Deixis,task_13,1,0.644
+distill_llama_8b,Reference,task_14,1,0.5021834061135371

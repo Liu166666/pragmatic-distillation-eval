@@ -1,0 +1,5 @@
+model_key,num_core_tasks,missing_core_tasks,core_pragmatics_score
+qwen_math_7b,4,,0.6318200178642319
+distill_qwen_7b,4,,0.6232991837144994
+llama_8b,4,,0.6658322540537409
+distill_llama_8b,4,,0.6074573809860511

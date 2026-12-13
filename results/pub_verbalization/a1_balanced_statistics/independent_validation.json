@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "method": "Model-level BA draws compared with direct paired correctness-difference resampling; unit tests independently enumerate toy distributions and scalar percentiles.",
+  "statistical_float_tolerance_pp": 1e-10,
+  "prediction_scores_not_changed_or_tolerance_adjusted": true,
+  "rows": [
+    {
+      "task": "task_12",
+      "family": "Qwen",
+      "variant": "V0",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_12",
+      "family": "Qwen",
+      "variant": "V1",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_12",
+      "family": "Qwen",
+      "variant": "V2",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_12",
+      "family": "Llama",
+      "variant": "V0",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_12",
+      "family": "Llama",
+      "variant": "V1",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_12",
+      "family": "Llama",
+      "variant": "V2",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_13",
+      "family": "Qwen",
+      "variant": "V0",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_13",
+      "family": "Qwen",
+      "variant": "V1",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_13",
+      "family": "Qwen",
+      "variant": "V2",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_13",
+      "family": "Llama",
+      "variant": "V0",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_13",
+      "family": "Llama",
+      "variant": "V1",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    },
+    {
+      "task": "task_13",
+      "family": "Llama",
+      "variant": "V2",
+      "delta_and_change_draws_verified": 10000,
+      "ci_endpoints_verified": true
+    }
+  ]
+}

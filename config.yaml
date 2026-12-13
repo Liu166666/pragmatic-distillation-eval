@@ -1,0 +1,33 @@
+models:
+  qwen_math_7b:
+    name: Qwen/Qwen2.5-Math-7B
+    family: Qwen
+    type: baseline
+  distill_qwen_7b:
+    name: deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+    family: Qwen
+    type: distill
+  llama_8b:
+    name: meta-llama/Meta-Llama-3.1-8B
+    family: Llama
+    type: baseline
+  distill_llama_8b:
+    name: deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+    family: Llama
+    type: distill
+tasks:
+  task_4:
+    phenomenon: Implicature
+    file: data/processed/task_4_converted.jsonl
+  task_12:
+    phenomenon: Presupposition
+    file: data/processed/task_12_converted.jsonl
+  task_13:
+    phenomenon: Deixis
+    file: data/processed/task_13_converted.jsonl
+  task_14:
+    phenomenon: Reference
+    file: data/processed/task_14_converted.jsonl
+evaluation:
+  scoring: normalized_log_likelihood
+  load_in_4bit: true

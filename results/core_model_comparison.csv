@@ -1,0 +1,3 @@
+family,distilled_model,baseline_model,distilled_score,baseline_score,delta_core
+Qwen,distill_qwen_7b,qwen_math_7b,0.6232991837144994,0.6318200178642319,-0.008520834149732481
+Llama,distill_llama_8b,llama_8b,0.6074573809860511,0.6658322540537409,-0.05837487306768985

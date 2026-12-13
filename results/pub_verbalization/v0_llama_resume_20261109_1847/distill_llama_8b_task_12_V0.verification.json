@@ -1,0 +1,19 @@
+{
+  "model": "distill_llama_8b",
+  "task": "task_12",
+  "n_evaluated": 2563,
+  "gold_label_exact_matches": 2563,
+  "prediction_exact_matches": 2563,
+  "correctness_exact_matches": 2563,
+  "candidate_string_exact_matches": 2563,
+  "answer_text_exact_matches": 2563,
+  "score_vector_exact_matches": 2563,
+  "candidate_score_exact_matches": 5126,
+  "candidate_scores_compared": 5126,
+  "max_absolute_score_difference": 0.0,
+  "checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+  "checkpoint_revision": "6a6f4aa4197940add57724a7707d069478df56b1",
+  "status": "PASS",
+  "tolerance_applied": false,
+  "prediction_sha256": "0c150ef4636218dbfd9a20dc66bc30c74bb1e30bcf2cb02cd927b6916d6b2714"
+}

@@ -1,0 +1,19 @@
+{
+  "model": "qwen_math_7b",
+  "task": "task_12",
+  "n_evaluated": 2563,
+  "gold_label_exact_matches": 2563,
+  "prediction_exact_matches": 2563,
+  "correctness_exact_matches": 2563,
+  "candidate_string_exact_matches": 2563,
+  "answer_text_exact_matches": 2563,
+  "score_vector_exact_matches": 2563,
+  "candidate_score_exact_matches": 5126,
+  "candidate_scores_compared": 5126,
+  "max_absolute_score_difference": 0.0,
+  "checkpoint": "Qwen/Qwen2.5-Math-7B",
+  "checkpoint_revision": "b101308fe89651ea5ce025f25317fea6fc07e96e",
+  "status": "PASS",
+  "tolerance_applied": false,
+  "prediction_sha256": "436654c673724a8763b34e987f0f93d203e7d3698c39f76ab192091232a00b37"
+}

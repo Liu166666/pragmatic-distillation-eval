@@ -1,0 +1,9 @@
+family,task,phenomenon,num_samples,baseline_model,distill_model,baseline_accuracy,distill_accuracy,observed_delta,ci_lower_95,ci_upper_95,significant_direction,n_bootstrap,seed
+Qwen,task_4,Implicature,2000,qwen_math_7b,distill_qwen_7b,0.6165,0.595,-0.021500000000000075,-0.0405,-0.0025,baseline_higher,10000,42
+Qwen,task_12,Presupposition,2563,qwen_math_7b,distill_qwen_7b,0.8181818181818182,0.777214202106906,-0.04096761607491228,-0.05462348809988295,-0.026921576277799453,baseline_higher,10000,42
+Qwen,task_13,Deixis,1000,qwen_math_7b,distill_qwen_7b,0.645,0.645,0.0,-0.007,0.007,not_significant,10000,42
+Qwen,task_14,Reference,458,qwen_math_7b,distill_qwen_7b,0.44759825327510916,0.4759825327510917,0.028384279475982543,-0.008733624454148471,0.06550218340611354,not_significant,10000,42
+Llama,task_4,Implicature,2000,llama_8b,distill_llama_8b,0.6565,0.595,-0.0615,-0.08201249999999999,-0.0405,baseline_higher,10000,42
+Llama,task_12,Presupposition,2563,llama_8b,distill_llama_8b,0.8408115489660554,0.6886461178306672,-0.15216543113538816,-0.17206398751463128,-0.13265704252828717,baseline_higher,10000,42
+Llama,task_13,Deixis,1000,llama_8b,distill_llama_8b,0.642,0.644,0.0020000000000000018,-0.002,0.006,not_significant,10000,42
+Llama,task_14,Reference,458,llama_8b,distill_llama_8b,0.5240174672489083,0.5021834061135371,-0.02183406113537123,-0.05895196506550218,0.015283842794759825,not_significant,10000,42

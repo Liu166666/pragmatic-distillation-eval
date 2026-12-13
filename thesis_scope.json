@@ -1,0 +1,54 @@
+{
+  "title": "Pragmatic Understanding in Reasoning-Distilled Large Language Models: A Comparative Study",
+  "primary": "PUB",
+  "tasks": {
+    "task_4": 2000,
+    "task_12": 2563,
+    "task_13": 1000,
+    "task_14": 458
+  },
+  "primary_metric": "V0 macro-averaged ordinary accuracy",
+  "sensitivity": {
+    "tasks": [
+      "task_12",
+      "task_13"
+    ],
+    "variants": [
+      "V0",
+      "V1",
+      "V2"
+    ],
+    "metrics": [
+      "accuracy",
+      "balanced accuracy"
+    ]
+  },
+  "bootstrap": {
+    "n": 10000,
+    "seed": 42,
+    "ci": "95% percentile",
+    "balanced_accuracy": "paired within gold classes"
+  },
+  "qualitative": {
+    "task": "task_4",
+    "n_per_family": 60,
+    "total": 120,
+    "resampled": false
+  },
+  "auxiliary": {
+    "benchmark": "GSM8K",
+    "n": 500,
+    "setting": "zero-shot step-by-step",
+    "max_new_tokens": 256,
+    "metric": "numerical exact match"
+  },
+  "verification": {
+    "tasks": [
+      "task_12",
+      "task_13"
+    ],
+    "variant": "V0",
+    "predictions": 14252,
+    "candidate_scores": 28504
+  }
+}

@@ -1,0 +1,5 @@
+model,num_samples,correct,accuracy
+qwen_math_7b,500,375,0.750000
+distill_qwen_7b,500,411,0.822000
+llama_8b,500,51,0.102000
+distill_llama_8b,500,215,0.430000

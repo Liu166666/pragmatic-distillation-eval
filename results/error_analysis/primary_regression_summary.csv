@@ -1,0 +1,3 @@
+﻿family,task,phenomenon,num_samples,regression_count,regression_rate,improvement_count,improvement_rate,net_change_count,delta_accuracy
+Qwen,task_4,Implicature,2000,210,0.105,167,0.0835,-43,-0.0215
+Llama,task_4,Implicature,2000,291,0.1455,168,0.084,-123,-0.0615

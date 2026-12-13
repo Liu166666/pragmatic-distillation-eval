@@ -1,0 +1,19 @@
+{
+  "model": "distill_qwen_7b",
+  "task": "task_13",
+  "n_evaluated": 1000,
+  "gold_label_exact_matches": 1000,
+  "prediction_exact_matches": 1000,
+  "correctness_exact_matches": 1000,
+  "candidate_string_exact_matches": 1000,
+  "answer_text_exact_matches": 1000,
+  "score_vector_exact_matches": 1000,
+  "candidate_score_exact_matches": 2000,
+  "candidate_scores_compared": 2000,
+  "max_absolute_score_difference": 0.0,
+  "checkpoint": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+  "checkpoint_revision": "916b56a44061fd5cd7d6a8fb632557ed4f724f60",
+  "status": "PASS",
+  "tolerance_applied": false,
+  "prediction_sha256": "88774e1adba7581ce25051606b22994e773e2e03e9f7b41fa340452d86e7e51d"
+}

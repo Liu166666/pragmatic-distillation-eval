@@ -1,0 +1,19 @@
+{
+  "model": "llama_8b",
+  "task": "task_12",
+  "n_evaluated": 2563,
+  "gold_label_exact_matches": 2563,
+  "prediction_exact_matches": 2563,
+  "correctness_exact_matches": 2563,
+  "candidate_string_exact_matches": 2563,
+  "answer_text_exact_matches": 2563,
+  "score_vector_exact_matches": 2563,
+  "candidate_score_exact_matches": 5126,
+  "candidate_scores_compared": 5126,
+  "max_absolute_score_difference": 0.0,
+  "checkpoint": "meta-llama/Meta-Llama-3.1-8B",
+  "checkpoint_revision": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+  "status": "PASS",
+  "tolerance_applied": false,
+  "prediction_sha256": "dbc339b5e2fef5ee147f5192b1bc80274e6c1d0123fe19e7a4fa8caebfd16a1f"
+}

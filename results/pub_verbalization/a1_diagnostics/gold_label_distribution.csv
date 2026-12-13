@@ -1,0 +1,3 @@
+task,n,positive_label,negative_label,positive_name,negative_name,positive_n,negative_n,positive_fraction,negative_fraction,majority_label,majority_accuracy,dataset_sha256
+task_12,2563,0,1,Valid,Invalid,2156,407,0.8412017167381974,0.15879828326180256,0,0.8412017167381974,7558ec2d5640cb022a565216fe321532f27eb222ea016f30373009a04bb5b2dc
+task_13,1000,0,1,Yes,No,643,357,0.643,0.357,0,0.643,814e55bbc7056b8bd91175be2d40565db8204ef2356c4a1d2db3e4c57f9fb038
